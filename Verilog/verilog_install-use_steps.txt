@@ -1,0 +1,16 @@
+This is for installing and runing iVerilog on a Ubuntu machine.
+
+sudo apt-get install iverilog
+sudo apt-get install gtkwave
+
+iverilog -o out.des -s add_1b_test add_1b_test.v add_1b.v
+vvp out.des
+gtkwave add_1b.vcd
+
+
+
+If you do not have a Ubuntu machine available options are:
+a) Install Oracle VBox on your machine, build and use a Ubuntu Virtual Machine (VM).
+b) Find alternative intallation options.
+c) Find and use online options.
+
